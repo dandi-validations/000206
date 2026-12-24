@@ -1,0 +1,33 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-24 14:12:13,015 [    INFO] Validating 1 file
+2026-12-24 14:12:17,866 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: SpatialSeries 'SpatialSeries': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/behavior.py:58: UserWarning: SpatialSeries 'SpatialSeries' has data shape (2, 6241) which is not compliant with NWB 2.5 and greater. The second dimension should have length <= 3 to represent at most x, y, z.
+  warnings.warn("SpatialSeries '%s' has data shape %s which is not compliant with NWB 2.5 and greater. "
+2026-12-24 14:12:18,503 [    INFO] [1/1] sub-TIGRE296/sub-TIGRE296_behavior+ophys.nwb: 5 issues
+2026-12-24 14:12:18,743 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 6
+By severity:
+  ERROR: 3
+  WARNING: 2
+  INFO: 1
+By validator:
+  nwbinspector: 4
+  dandi: 1
+  pynwb: 1
+By standard:
+  N/A: 4
+  DANDI-LAYOUT: 1
+  NWB: 1
+2026-12-24 14:12:18,744 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.24-14.12.10Z-3802.log
+2026-12-24 14:12:19,434 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.24-14.12.19Z-4451.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
